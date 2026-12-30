@@ -1,6 +1,10 @@
 # Global Electronic Retailer Dashboard Analysis
 
-An end-to-end Sales Analysis with Excel for a fictitious global electronics retailer, including tables containing information about transactions, products, customers, stores and currency exchange rates.
+An end-to-end sales analytics portfolio project analyzing transactions, products, customers, stores, and currency exchange rates from a fictitious global electronics retailer.
+
+**Tools Used:** Microsoft Excel (XLOOKUP, SUMIFS, COUNTIFS, Charts)
+
+**Methods / Metrics:** Data Cleaning, Sales Trend Analysis, Seasonality Analysis, Customer Analysis, Dashboarding, Revenue, Profit Margin, Average Order Value (AOV), Repeat Purchase Rate
 
 ---
 ## 📌 Business Overview
